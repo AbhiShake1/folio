@@ -52,7 +52,7 @@ export const heroConfig: HeroConfig = {
   subtitleLine1:
     "I build software that ships. 4+ years of making things work across mobile and web.",
   subtitleLine2:
-    "These days I'm obsessed with making AI actually useful — not demos, real products.",
+    "These days I'm pushing AI past its limits — autonomous systems, computer use, and orchestration that feels like magic.",
   ctaText: "See what I've built",
 };
 
@@ -134,11 +134,11 @@ export const capabilityDetailConfig: CapabilityDetailConfig = {
   capabilities: {
     "ai-llm-engineering": {
       title: "AI & LLM Engineering",
-      subtitle: "Making AI useful in real products, not just demos.",
+      subtitle: "Making autonomous AI actually autonomous — at scale, with proof.",
       paragraphs: [
-        "I don't just call LLM APIs — I rethink the entire product model around them. At Growthzilla, I integrated OpenAI APIs into core features, building automated content workflows and intelligent user interactions that cut manual operations significantly. This meant going far beyond basic prompt engineering into agentic automation layers.",
-        "My AI work spans OpenAI, Anthropic Claude, and Gemini APIs. I've built RAG pipelines, prompt engineering systems, and custom Claude Code skills (published as npm packages). I also authored the taskflow-skill, letting any Claude session orchestrate multi-agent harnesses through the taskflow SDK.",
-        "I understand the difference between demo-worthy AI and production AI. That means handling rate limits, retries, streaming, context window management, and cost optimization — all while keeping latency low and user experience smooth.",
+        "AI is already past API calls. It's in cloud code, Kimi code, and everywhere. What I focus on is making sure autonomous actions are actually autonomous for large workflows — with verification proofs, not just promises. I build systems that orchestrate multi-step workflows, operate computers end-to-end, and verify their own output so you don't have to babysit them.",
+        "My work spans OpenAI, Anthropic Claude, and Gemini — but the real challenge isn't calling the model, it's making the agent trustworthy at scale. I've built self-healing loops, explicit handoff protocols, and verification harnesses that prove the work got done right. The taskflow-skill and agents-mcp spec are part of this: standardizing how agents expose tools, verify results, and recover from failure.",
+        "Production autonomy means more than handling rate limits and retries. It means verification — screenshots, logs, test passes, and audit trails that prove the agent did what it said. I architect for the messy reality of large workflows where one wrong step cascades, and I build the guardrails that keep autonomy from becoming chaos.",
       ],
     },
     "fullstack-systems": {
@@ -185,9 +185,9 @@ export interface ArchitectureConfig {
 export const architectureConfig: ArchitectureConfig = {
   sectionLabel: "APPROACH",
   videoPath: "/videos/cinematic-vision.mp4",
-  title: "Engineering with AI as a Teammate",
+  title: "Orchestrating Autonomous Systems",
   description:
-    "I don't treat AI as a black box API call. I treat it as a specialized teammate — one that needs clear responsibilities, handoff protocols, and error recovery. This changes how you architect systems: smaller focused components, explicit contracts between modules, and graceful degradation when any agent fails. The result is software that feels less like magic and more like a well-run team.",
+    "AI is already useful for shipping real products. What excites me is pushing it beyond its limits — building agents that autonomously operate computers, self-heal when they fail, and orchestrate complex workflows without human hand-holding. I architect systems where specialized agents hand off tasks, recover from errors, and produce coherent results. The result isn't just useful software — it's software that feels like magic.",
 };
 
 // ============================================================

@@ -1,8 +1,29 @@
-# Abhishek Pandey — Portfolio
+# Abhishek Pandey — Autonomous Systems & Agent Orchestration
 
 A dark, cinematic developer portfolio built with React + Vite + Tailwind CSS, featuring an animated amber digital rain background.
 
+> **These days I'm pushing AI past its limits — autonomous systems, computer use, and orchestration that feels like magic.**
+
 Live at: [https://ppqxunahzgsic.kimi.page](https://ppqxunahzgsic.kimi.page)
+
+---
+
+## Screenshots
+
+### Hero
+![Hero](../screenshots/screenshot-hero.png)
+
+### Expertise
+![Expertise](../screenshots/screenshot-expertise.png)
+
+### Approach
+![Approach](../screenshots/screenshot-approach.png)
+
+### Projects
+![Projects](../screenshots/screenshot-projects.png)
+
+### Full Page
+![Full Page](../screenshots/screenshot-full.png)
 
 ---
 
@@ -23,7 +44,7 @@ Live at: [https://ppqxunahzgsic.kimi.page](https://ppqxunahzgsic.kimi.page)
 |---------|---------|
 | Hero | Name, ASCII art face, animated digital rain background |
 | Expertise | AI & LLM Engineering, Fullstack Web, Agent Orchestration, Mobile |
-| Approach | Philosophy video + "Engineering with AI as a Teammate" |
+| Approach | Philosophy video + "Orchestrating Autonomous Systems" |
 | Projects | 8 projects with co-authors, years, and discipline tags |
 | Footer | Contact links + resume download |
 
